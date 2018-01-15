@@ -11,6 +11,6 @@ Milestone Madness is a digital, self running, tournament.
 The first version was basically a rough prototype; Game Jammed out in one night.
 * **Player Profiles** - Each entrant's profile was simple and purely cosmetic. It contained a Team Name (silly) and Motto (silly)
 * **Tournament Format** - It was a single stage. Everyone was randomly seeded. Matches occurred one at a time.
-* **Match-Up** - Match-Up's were best of 3 tick-tack-toe. Totally random.
+* **Match-Up** - Each result was determined by a best of 3 tick-tack-toe game. Computer driven, totally random.
 
 
