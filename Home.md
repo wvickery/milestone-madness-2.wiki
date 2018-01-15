@@ -14,4 +14,18 @@ The first version was basically a rough prototype; Game Jammed out in one night.
 * **Timing** - Each match-up happened on a regular cadence so that it ended in the afternoon.
 * **Broadcast** - The event was run off of a laptop, and streamed to a twitch stream so that anyone could watch it happen.
 
+## This Time Around (Milestone Madness 2)
+Milestone Madness 2 will have the same bones:
+* Entrant Interaction with a Profile
+* Automated Tournament
+* Broadcast for watching throughout the day
+
+But this time around the goal is to give people more of a reason to be engaged rather than see if they won tick-tack-toe.
+* New Game
+* Profiles actually guide how they do, but not so much they fully influence their outcome
+* Maintain the automated tournament
+* Improve on the viewing experience. 
+
+Check out the [design doc](https://github.com/wvickery/milestone-madness-2/wiki/Design-Doc) for more details. 
+
 
