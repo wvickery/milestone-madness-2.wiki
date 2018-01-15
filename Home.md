@@ -21,8 +21,8 @@ Milestone Madness 2 will have the same bones:
 * Broadcast for watching throughout the day
 
 But this time around the goal is to give people more of a reason to be engaged rather than see if they won tick-tack-toe.
-* New Game
-* Profiles actually guide how they do, but not so much they fully influence their outcome
+* New underlying game (ie not tick-tack-toe)
+* Profiles actually affect match-ups, but not so much they fully influence the outcome. (ie still mostly random)
 * Maintain the automated tournament
 * Improve on the viewing experience. 
 
